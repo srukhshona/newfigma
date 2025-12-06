@@ -1,0 +1,324 @@
+*{
+    background-color: #FEFBF1;
+    color: #703412;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+}
+.ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 90px;
+    height: 61px;
+    top: 7px;
+    font-weight: 400;
+    font-size: 19px;
+    margin-top: 15px;
+    font-family: roboto;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.bir{
+width: 100%;
+height: 50px;
+margin-top: 120px;
+margin-left: 77px;
+}
+.ikki{
+    width: 100%;
+    height: 264px;
+    margin-top: 30px;
+    margin-left: 72px;
+    font-weight: 400;
+    font-size: 80px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.uch{
+    width: 100%;
+    height: 125px;
+    margin-left: 72px;
+    margin-top: 140px;
+    font-weight: 400;
+    font-size: 32px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.cards{
+    width: 100%;
+    margin-left: 72px;
+    margin-top: 135px;
+    display: grid;
+    grid-template-columns: repeat(3, 5fr);
+}
+.card{
+    text-align: start;
+    
+}
+.card img{
+    width: 430px;
+    border-radius: 15px;
+}
+.text-title{
+    font-weight: 400;
+    font-size: 29px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.text-desc{
+    font-weight: 400;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.footer{
+    width: 100%;
+    height: 700px;
+    background-color: #084935;
+    margin-top: 90px;
+    color: white;
+}
+.box{
+position: absolute;
+margin-left: 72px;
+margin-top: 150px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+font-size: 18px;
+}
+.boxes{
+    position: absolute;
+    margin-left: 72px;
+    margin-top: 200px;
+    font-size: 39px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.boxs{
+    position: absolute;
+    margin-left: 72px;
+    margin-top: 248px;
+    font-size: 37px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.oxiri{
+    list-style-type: none;
+    position: absolute;
+    margin-left: 70px;
+    margin-top: 360px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.oxirgi{
+    list-style-type: none;
+    position: absolute;
+    /* background-color: #084935;
+    color: white; */
+    margin-left: 540px;
+    margin-top: 360px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.oxirgii{
+    list-style-type: none;
+    position: absolute;
+    /* background-color: #084935;
+    color: white; */
+    margin-left: 1000px;
+    margin-top: 360px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.oxiirgi{
+    list-style-type: none;
+    position: absolute;
+    /* background-color: #084935;
+    color: white; */
+    margin-left: 1400px;
+    margin-top: 360px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.box, .boxes, .boxs, .oxiri, .oxirgi, .oxirgii, .oxiirgi{
+    background-color: #084935;
+    color: rgba(255, 255, 255, 0.911);
+}
+li{
+    background-color: #084935;
+    color: rgba(255, 255, 255, 0.821);
+}
+#kk{
+    background-color: #084935;
+    color: rgba(255, 255, 255, 0.911);
+    margin-left: 72px;
+    margin-top: 640px;
+    position: absolute;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.divcha{
+    width: 100%;
+    height: 1px;
+    position: absolute;
+    margin-top: 600px;
+}
+
+@media(max-width: 576px){
+    .ul{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    width: 1200px;
+    gap: 50px;
+    height: 31px;
+    top: 7px;
+    font-weight: 400;
+    font-size: 20px;
+    margin-top: 20px;
+    font-family: roboto;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.bir{
+width: 1200px;
+height: 60px;
+margin-top: 120px;
+margin-left: 77px;
+font-size: 28px;
+}
+.ikki{
+    width: 1200px;
+    height: 250px;
+    margin-top: 30px;
+    margin-left: 72px;
+    font-weight: 400;
+    font-size: 80px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.uch{
+    width: 1200px;
+    height: 100px;
+    margin-left: 72px;
+    margin-top: 140px;
+    font-weight: 400;
+    font-size: 39px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.cards{
+    width: 100%;
+    margin-left: 72px;
+    margin-top: 135px;
+    display: grid;
+    grid-template-columns: repeat(3, 3fr);
+    gap: 50px;
+}
+.card{
+    text-align: start;
+    
+}
+.card img{
+    width: 380px;
+    border-radius: 15px;
+}
+.text-title{
+    font-weight: 400;
+    font-size: 29px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.text-desc{
+    font-weight: 400;
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.footer{
+    width: 1600px;
+    height: 700px;
+    background-color: #084935;
+    margin-top: 90px;
+    color: white;
+}
+.box{
+position: absolute;
+margin-left: 72px;
+margin-top: 150px;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+font-size: 18px;
+}
+.boxes{
+    position: absolute;
+    margin-left: 72px;
+    margin-top: 200px;
+    font-size: 35px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.boxs{
+    width: 1200px;
+    position: absolute;
+    margin-left: 72px;
+    margin-top: 248px;
+    font-size: 33px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.oxiri{
+    list-style-type: none;
+    position: absolute;
+    margin-left: 70px;
+    margin-top: 360px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.oxirgi{
+    list-style-type: none;
+    position: absolute;
+    margin-left: 350px;
+    margin-top: 360px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.oxirgii{
+    list-style-type: none;
+    position: absolute;
+    margin-left: 600px;
+    margin-top: 360px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.oxiirgi{
+    list-style-type: none;
+    position: absolute;
+    margin-left: 900px;
+    margin-top: 360px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.box, .boxes, .boxs, .oxiri, .oxirgi, .oxirgii, .oxiirgi{
+    background-color: #084935;
+    color: rgba(255, 255, 255, 0.911);
+}
+li{
+    background-color: #084935;
+    color: rgba(255, 255, 255, 0.821);
+}
+#kk{
+    background-color: #084935;
+    color: rgba(255, 255, 255, 0.911);
+    margin-left: 72px;
+    margin-top: 640px;
+    position: absolute;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.divcha{
+    width: 1600px;
+    height: 1px;
+    position: absolute;
+    margin-top: 600px;
+}
+}
